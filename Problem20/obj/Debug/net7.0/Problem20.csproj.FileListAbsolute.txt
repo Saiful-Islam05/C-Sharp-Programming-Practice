@@ -1,0 +1,15 @@
+E:\C# Programming\Assignment01\Problem20\bin\Debug\net7.0\Problem20.exe
+E:\C# Programming\Assignment01\Problem20\bin\Debug\net7.0\Problem20.deps.json
+E:\C# Programming\Assignment01\Problem20\bin\Debug\net7.0\Problem20.runtimeconfig.json
+E:\C# Programming\Assignment01\Problem20\bin\Debug\net7.0\Problem20.dll
+E:\C# Programming\Assignment01\Problem20\bin\Debug\net7.0\Problem20.pdb
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.csproj.AssemblyReference.cache
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.AssemblyInfoInputs.cache
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.AssemblyInfo.cs
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.csproj.CoreCompileInputs.cache
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.dll
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\refint\Problem20.dll
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.pdb
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\Problem20.genruntimeconfig.cache
+E:\C# Programming\Assignment01\Problem20\obj\Debug\net7.0\ref\Problem20.dll

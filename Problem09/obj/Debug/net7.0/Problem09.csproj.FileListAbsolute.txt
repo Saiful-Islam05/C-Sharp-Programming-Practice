@@ -1,0 +1,15 @@
+E:\C# Programming\Assignment01\Problem09\bin\Debug\net7.0\Problem09.exe
+E:\C# Programming\Assignment01\Problem09\bin\Debug\net7.0\Problem09.deps.json
+E:\C# Programming\Assignment01\Problem09\bin\Debug\net7.0\Problem09.runtimeconfig.json
+E:\C# Programming\Assignment01\Problem09\bin\Debug\net7.0\Problem09.dll
+E:\C# Programming\Assignment01\Problem09\bin\Debug\net7.0\Problem09.pdb
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.csproj.AssemblyReference.cache
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.AssemblyInfoInputs.cache
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.AssemblyInfo.cs
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.csproj.CoreCompileInputs.cache
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.dll
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\refint\Problem09.dll
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.pdb
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\Problem09.genruntimeconfig.cache
+E:\C# Programming\Assignment01\Problem09\obj\Debug\net7.0\ref\Problem09.dll

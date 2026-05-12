@@ -1,0 +1,15 @@
+E:\C# Programming\Assignment01\Problem43\bin\Debug\net7.0\Problem43.exe
+E:\C# Programming\Assignment01\Problem43\bin\Debug\net7.0\Problem43.deps.json
+E:\C# Programming\Assignment01\Problem43\bin\Debug\net7.0\Problem43.runtimeconfig.json
+E:\C# Programming\Assignment01\Problem43\bin\Debug\net7.0\Problem43.dll
+E:\C# Programming\Assignment01\Problem43\bin\Debug\net7.0\Problem43.pdb
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.csproj.AssemblyReference.cache
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.AssemblyInfoInputs.cache
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.AssemblyInfo.cs
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.csproj.CoreCompileInputs.cache
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.dll
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\refint\Problem43.dll
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.pdb
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\Problem43.genruntimeconfig.cache
+E:\C# Programming\Assignment01\Problem43\obj\Debug\net7.0\ref\Problem43.dll

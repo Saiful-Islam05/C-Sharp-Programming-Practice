@@ -1,0 +1,15 @@
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.csproj.AssemblyReference.cache
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.GeneratedMSBuildEditorConfig.editorconfig
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.AssemblyInfoInputs.cache
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.AssemblyInfo.cs
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.csproj.CoreCompileInputs.cache
+E:\C# Programming\Assignment01\Problem31\bin\Debug\net7.0\Problem31.exe
+E:\C# Programming\Assignment01\Problem31\bin\Debug\net7.0\Problem31.deps.json
+E:\C# Programming\Assignment01\Problem31\bin\Debug\net7.0\Problem31.runtimeconfig.json
+E:\C# Programming\Assignment01\Problem31\bin\Debug\net7.0\Problem31.dll
+E:\C# Programming\Assignment01\Problem31\bin\Debug\net7.0\Problem31.pdb
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.dll
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\refint\Problem31.dll
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.pdb
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\Problem31.genruntimeconfig.cache
+E:\C# Programming\Assignment01\Problem31\obj\Debug\net7.0\ref\Problem31.dll
